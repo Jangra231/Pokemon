@@ -1,0 +1,174 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  padding: 10px 10px 10px 10px;
+  font-family: "Poppins", sans-serif;
+}
+
+.container {
+  height: 100%;
+  width: 100%;
+  position: relative;
+}
+
+.container .left {
+  width: 65%;
+  height: 100%;
+  background-color: #fbc50b;
+  position: absolute;
+  border-radius: 18px 0 0 18px;
+  left: 0;
+  overflow: hidden;
+}
+
+.container .right {
+  width: 35%;
+  height: 100%;
+  background-color: #fbe8b5;
+  position: absolute;
+  border-radius: 0 18px 18px 0;
+  right: 0;
+}
+
+.container .left .logo {
+  position: absolute;
+  width: 200px;
+  top: 0.5%;
+  left: 5%;
+}
+
+.container .left #p1 {
+  position: absolute;
+  top: 25%;
+  left: 9.4%;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 6px;
+}
+
+.container .left h1 {
+  position: absolute;
+  top: 30%;
+  left: 8.5%;
+  font-size: 120px;
+  font-weight: 700;
+}
+
+.container .left p {
+  position: absolute;
+  top: 50%;
+  left: 9.4%;
+  width: 380px;
+  line-height: 1.4;
+  word-spacing: 7px;
+  font-size: 16px;
+}
+
+.circle-design {
+  position: absolute;
+}
+
+.left .circle-design {
+  position: absolute;
+  height: 70px;
+  opacity: 0.4;
+  left: 5%;
+  bottom: 14%;
+}
+
+.pagination {
+  position: absolute;
+  bottom: 31%;
+  left: 9.2%;
+}
+
+.line {
+  width: 40px;
+  height: 2px;
+  background: black;
+  position: absolute;
+  top: 8px;
+  font-weight: 600;
+}
+
+.page-number {
+  position: absolute;
+  left: 55px;
+  font-weight: 600;
+}
+
+.right .ri-menu-line {
+  font-size: 50px;
+  position: absolute;
+  right: 6%;
+  top: 5%;
+}
+
+.right .circles {
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  color: black;
+  background-color: black;
+  top: 40%;
+  right: 6%;
+}
+
+.right .circles1 {
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  color: black;
+  background-color: #fbc410;
+  top: 44%;
+  right: 6%;
+}
+
+.right .circles2 {
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  color: black;
+  background-color: #fbc410;
+  top: 48%;
+  right: 6%;
+}
+
+.right .circles3 {
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  color: black;
+  background-color: #fbc410;
+  top: 52%;
+  right: 6%;
+}
+
+.right .circles4 {
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  color: black;
+  background-color: #fbc410;
+  top: 56%;
+  right: 6%;
+}
+
+.hero .heroimg {
+  position: absolute;
+  height: 85%;
+  right: 11%;
+  top: 10%;
+}
